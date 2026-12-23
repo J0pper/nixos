@@ -69,6 +69,9 @@
 #   };
 # }
 {
+  fileSystems."/nix".neededForBoot = true;
+  fileSystems."/persistent".neededForBoot = true; # sometimes needed too
+
   disko.devices.nodev = {
     "/" = {
       fsType = "tmpfs";
