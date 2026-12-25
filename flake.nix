@@ -14,8 +14,8 @@
       modules = [
         inputs.disko.nixosModules.disko
         inputs.preservation.nixosModules.default
-        ./configuration.nix
-        ./disko.nix
+        ./hosts/dragonfly/configuration.nix
+        ./disko-configs/dragonfly.nix
         ./preservation.nix
       ];
     };
